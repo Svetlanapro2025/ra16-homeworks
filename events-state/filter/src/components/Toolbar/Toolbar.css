@@ -1,0 +1,25 @@
+.toolbar {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.toolbar button {
+    padding: 10px 20px;
+    border: 1px solid #333;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+}
+
+.toolbar button.buttonActive {
+    background-color: #333;
+    color: #fff;
+}
+
+.toolbar button.buttonInactive {
+    background-color: #fff;
+    color: #333;
+}
